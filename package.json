@@ -1,0 +1,16 @@
+{
+  "name": "iphones-vitoria",
+  "version": "1.0.0",
+  "description": "Site da loja de iPhones",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "serve": "npx http-server . -p 3000 -o"
+  },
+  "keywords": ["iphone", "store", "website", "html", "css", "javascript"],
+  "author": "Thiago",
+  "license": "MIT",
+  "devDependencies": {}
+}
+

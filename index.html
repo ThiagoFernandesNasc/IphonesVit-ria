@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iphones Vitória - Sua Loja de iPhones</title>
+    <meta name="description" content="A melhor loja de iPhones da cidade. Encontre os modelos mais recentes com os melhores preços e garantia oficial Apple.">
+    <meta name="keywords" content="iPhone, Apple, loja, celular, smartphone, tecnologia">
+    <meta name="author" content="Iphones Vitória">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://iphonestore.com.br/">
+    <meta property="og:title" content="Iphones Vitória - Sua Loja de iPhones">
+    <meta property="og:description" content="A melhor loja de iPhones da cidade. Encontre os modelos mais recentes com os melhores preços.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://iphonestore.com.br/">
+    <meta property="twitter:title" content="Iphones Vitória - Sua Loja de iPhones">
+    <meta property="twitter:description" content="A melhor loja de iPhones da cidade. Encontre os modelos mais recentes com os melhores preços.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- PWA -->
+    <meta name="theme-color" content="#007AFF">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Iphones Vitória">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍎</text></svg>">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fab fa-apple"></i>
+                    <span>Iphones Vitória</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <div class="header-actions">
+                    <div class="cart-icon" id="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </div>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Os Melhores iPhones da Cidade</h1>
+                <p>Descubra a tecnologia de ponta da Apple com os preços mais competitivos do mercado</p>
+                <a href="#produtos" class="cta-button">Ver Produtos</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone">
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos Section -->
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <h2>Nossos Produtos</h2>
+            
+            <!-- Busca e Filtros -->
+            <div class="produtos-filtros">
+                <div class="busca-container">
+                    <input type="text" id="busca-produtos" placeholder="Buscar iPhones..." class="busca-input">
+                    <i class="fas fa-search busca-icon"></i>
+                </div>
+                <div class="filtros-container">
+                    <select id="filtro-preco" class="filtro-select">
+                        <option value="">Todos os preços</option>
+                        <option value="0-3000">Até R$ 3.000</option>
+                        <option value="3000-5000">R$ 3.000 - R$ 5.000</option>
+                        <option value="5000-7000">R$ 5.000 - R$ 7.000</option>
+                        <option value="7000-9000">R$ 7.000 - R$ 9.000</option>
+                        <option value="9000+">Acima de R$ 9.000</option>
+                    </select>
+                    <select id="filtro-modelo" class="filtro-select">
+                        <option value="">Todos os modelos</option>
+                        <option value="15">iPhone 15</option>
+                        <option value="14">iPhone 14</option>
+                        <option value="13">iPhone 13</option>
+                        <option value="12">iPhone 12</option>
+                        <option value="11">iPhone 11</option>
+                        <option value="SE">iPhone SE</option>
+                    </select>
+                    <button id="limpar-filtros" class="btn-limpar-filtros">
+                        <i class="fas fa-times"></i> Limpar Filtros
+                    </button>
+                </div>
+            </div>
+            
+            <div class="produtos-grid" id="produtos-grid">
+                <div class="produto-card" data-product="iPhone 15 Pro">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 15 Pro">
+                    <h3>iPhone 15 Pro</h3>
+                    <p>O mais avançado iPhone já criado</p>
+                    <span class="preco">R$ 8.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 15 Pro Max">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 15 Pro Max">
+                    <h3>iPhone 15 Pro Max</h3>
+                    <p>Máximo poder e tela imersiva</p>
+                    <span class="preco">R$ 9.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 15">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 15">
+                    <h3>iPhone 15</h3>
+                    <p>Perfeito equilíbrio entre preço e performance</p>
+                    <span class="preco">R$ 6.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 15 Plus">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 15 Plus">
+                    <h3>iPhone 15 Plus</h3>
+                    <p>Tela maior para mais produtividade</p>
+                    <span class="preco">R$ 7.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 14 Pro">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 14 Pro">
+                    <h3>iPhone 14 Pro</h3>
+                    <p>Performance profissional acessível</p>
+                    <span class="preco">R$ 7.499</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 14">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 14">
+                    <h3>iPhone 14</h3>
+                    <p>Excelente custo-benefício</p>
+                    <span class="preco">R$ 5.499</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 13 Pro">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 13 Pro">
+                    <h3>iPhone 13 Pro</h3>
+                    <p>Fotografia profissional avançada</p>
+                    <span class="preco">R$ 6.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 13">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 13">
+                    <h3>iPhone 13</h3>
+                    <p>Bateria de longa duração</p>
+                    <span class="preco">R$ 4.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 12 Pro">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 12 Pro">
+                    <h3>iPhone 12 Pro</h3>
+                    <p>Design icônico com performance</p>
+                    <span class="preco">R$ 5.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 12">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 12">
+                    <h3>iPhone 12</h3>
+                    <p>5G e design moderno</p>
+                    <span class="preco">R$ 4.499</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 11 Pro Max">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 11 Pro Max">
+                    <h3>iPhone 11 Pro Max</h3>
+                    <p>Tela Super Retina XDR</p>
+                    <span class="preco">R$ 5.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 11 Pro">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 11 Pro">
+                    <h3>iPhone 11 Pro</h3>
+                    <p>Tripla câmera profissional</p>
+                    <span class="preco">R$ 5.499</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone 11">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="iPhone 11">
+                    <h3>iPhone 11</h3>
+                    <p>Dual câmera e bateria incrível</p>
+                    <span class="preco">R$ 4.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+                <div class="produto-card" data-product="iPhone SE">
+                    <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA==&auto=format&fit=crop&w=1000&q=80" alt="iPhone SE">
+                    <h3>iPhone SE</h3>
+                    <p>iPhone compacto e acessível</p>
+                    <span class="preco">R$ 3.999</span>
+                    <button class="btn-comprar">Comprar</button>
+                    <button class="btn-ver-detalhes">Ver Detalhes</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Detalhes -->
+    <div id="modal-detalhes" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-img" src="" alt="iPhone">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-titulo"></h2>
+                    <p id="modal-descricao"></p>
+                    <div class="especificacoes">
+                        <h3>Especificações Técnicas</h3>
+                        <div id="modal-especs"></div>
+                    </div>
+                    <div class="preco-modal">
+                        <span id="modal-preco"></span>
+                    </div>
+                    <div class="quantidade-modal">
+                        <label for="quantidade">Quantidade:</label>
+                        <div class="quantidade-controles">
+                            <button type="button" class="btn-quantidade" onclick="alterarQuantidade(-1)">-</button>
+                            <input type="number" id="quantidade" value="1" min="1" max="10">
+                            <button type="button" class="btn-quantidade" onclick="alterarQuantidade(1)">+</button>
+                        </div>
+                    </div>
+                    <div class="botoes-modal">
+                        <button class="btn-comprar-modal">Adicionar ao Carrinho</button>
+                        <button class="btn-favorito">❤️ Favorito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal do Carrinho -->
+    <div id="modal-carrinho" class="modal">
+        <div class="modal-content modal-carrinho">
+            <span class="close">&times;</span>
+            <div class="modal-header">
+                <h2>🛒 Seu Carrinho</h2>
+            </div>
+            <div class="modal-body">
+                <div id="carrinho-items" class="carrinho-items">
+                    <!-- Items do carrinho serão inseridos aqui -->
+                </div>
+                <div class="carrinho-vazio" id="carrinho-vazio">
+                    <i class="fas fa-shopping-cart"></i>
+                    <p>Seu carrinho está vazio</p>
+                    <button class="btn-continuar-comprando" onclick="fecharCarrinho()">Continuar Comprando</button>
+                </div>
+                <div class="carrinho-total" id="carrinho-total" style="display: none;">
+                    <div class="total-info">
+                        <div class="subtotal">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">R$ 0,00</span>
+                        </div>
+                        <div class="frete">
+                            <span>Frete:</span>
+                            <span id="frete">Grátis</span>
+                        </div>
+                        <div class="total">
+                            <span>Total:</span>
+                            <span id="total">R$ 0,00</span>
+                        </div>
+                    </div>
+                    <div class="carrinho-botoes">
+                        <button class="btn-limpar-carrinho" onclick="limparCarrinho()">Limpar Carrinho</button>
+                        <button class="btn-finalizar-compra" onclick="finalizarCompra()">Finalizar Compra</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2>Sobre Nossa Loja</h2>
+                    <p>Somos especialistas em produtos Apple há mais de 10 anos, oferecendo a melhor experiência de compra para nossos clientes.</p>
+                    <div class="vantagens">
+                        <div class="vantagem">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Garantia Oficial</h4>
+                            <p>Todos os produtos com garantia Apple</p>
+                        </div>
+                        <div class="vantagem">
+                            <i class="fas fa-truck"></i>
+                            <h4>Entrega Rápida</h4>
+                            <p>Entrega em até 24h na sua cidade</p>
+                        </div>
+                        <div class="vantagem">
+                            <i class="fas fa-headset"></i>
+                            <h4>Suporte Especializado</h4>
+                            <p>Equipe treinada pela Apple</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-image">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Nossa Loja">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-content">
+                <div class="contato-info">
+                    <h3>Informações de Contato</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua xxxx, 123 - Centro<br>Sua Cidade - Estado</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(81) 99999-9999</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contato@iphonestore.com.br</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Sexta: 9h às 18h<br>Sábado: 9h às 16h</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contato-form">
+                    <div class="form-group">
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefone" name="telefone" placeholder="Seu telefone">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Iphones Vitória</h3>
+                    <p>Sua loja de confiança para produtos Apple</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#produtos">Produtos</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Produtos</h4>
+                    <ul>
+                        <li><a href="#">iPhone 15 Pro Max</a></li>
+                        <li><a href="#">iPhone 15 Pro</a></li>
+                        <li><a href="#">iPhone 15 Plus</a></li>
+                        <li><a href="#">iPhone 15</a></li>
+                        <li><a href="#">iPhone 14 Pro</a></li>
+                        <li><a href="#">iPhone 14</a></li>
+                        <li><a href="#">iPhone 13 Pro</a></li>
+                        <li><a href="#">iPhone 13</a></li>
+                        <li><a href="#">iPhone 12 Pro</a></li>
+                        <li><a href="#">iPhone 12</a></li>
+                        <li><a href="#">iPhone 11 Pro Max</a></li>
+                        <li><a href="#">iPhone 11 Pro</a></li>
+                        <li><a href="#">iPhone 11</a></li>
+                        <li><a href="#">iPhone SE</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Iphones Vitória. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
