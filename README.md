@@ -149,8 +149,8 @@ Para colocar o site online:
 ## 📧 Suporte
 
 Para dúvidas ou sugestões:
-- Email: contato@iphonestore.com.br
-- Telefone: (11) 99999-9999
+- Email: contato@iphonesvsa.com.br
+- Telefone: (81) 99999-9999
 
 ## 📄 Licença
 
