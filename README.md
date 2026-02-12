@@ -1,8 +1,8 @@
-# 🍎 iPhone Store - Site da Loja
+ Site da Loja
 
 Um site moderno e responsivo para loja de iPhones, desenvolvido com HTML, CSS e JavaScript puro. **Agora com funcionalidades completas de e-commerce!**
 
-## ✨ Características
+ Características
 
 - **Design Moderno**: Interface elegante e profissional
 - **Totalmente Responsivo**: Funciona perfeitamente em desktop, tablet e mobile
@@ -149,24 +149,10 @@ Para colocar o site online:
 ## 📧 Suporte
 
 Para dúvidas ou sugestões:
-- Email: contato@iphonestore.com.br
-- Telefone: (11) 99999-9999
+- Email: xxxxx@xxxx.com.br
+- Telefone: (81) 99999-9999
 
 ## 📄 Licença
 
 Este projeto é de uso livre para fins comerciais e pessoais.
 
----
-
-**Desenvolvido com ❤️ para sua loja de iPhones**
-
-### 🆕 Novidades da Versão 2.0
-
-- ✅ Carrinho de compras completo
-- ✅ Sistema de busca e filtros
-- ✅ PWA com Service Worker
-- ✅ Melhorias de acessibilidade
-- ✅ Performance otimizada
-- ✅ SEO aprimorado
-- ✅ Notificações toast
-- ✅ Persistência de dados
